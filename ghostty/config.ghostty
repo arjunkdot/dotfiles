@@ -1,0 +1,17 @@
+# Font
+font-family = "Geist Mono"
+
+# Background transparency
+background-opacity = 0.85
+
+# Background blur
+# background-blur = 60
+
+# Blueprint icon
+macos-icon = retro
+
+# Theme
+theme = iTerm2 Default
+
+# Restore previous window state
+window-save-state = always

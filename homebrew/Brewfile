@@ -1,0 +1,20 @@
+tap "homebrew/bundle"
+# GitHub command-line tool
+brew "gh"
+# Distributed revision control system
+brew "git"
+# Ambitious Vim-fork focused on extensibility and agility
+brew "neovim"
+# General-purpose scripting language
+brew "php"
+# Fast, disk space efficient package manager
+brew "pnpm"
+# Watch files and take action when they change
+brew "watchman"
+# Programming language designed for robustness, optimality, and clarity
+brew "zig"
+cargo "cargo-bundle"
+cargo "slint-lsp"
+cargo "slint-viewer"
+npm "corepack"
+npm "yarn"

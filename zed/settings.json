@@ -1,0 +1,119 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run the `open default settings` command
+// from the command palette or from `Zed` application menu.
+{
+  "agent_servers": {
+    "opencode": {
+      "type": "registry"
+    }
+  },
+  "outline_panel": {
+    "dock": "left",
+  },
+  "collaboration_panel": {
+    "dock": "left",
+  },
+  "agent": {
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": [],
+  },
+  "git_panel": {
+    "dock": "left",
+  },
+  "wrap_guides": [80],
+  "edit_predictions": {
+    "provider": "none",
+  },
+  "prettier": {
+    "allowed": true,
+  },
+  "project_panel": {
+    "dock": "left",
+  },
+  "rounded_selection": true,
+  "soft_wrap": "prefer_line",
+  "vim_mode": true,
+  "relative_line_numbers": "enabled",
+  "terminal": {
+    "dock": "right",
+  },
+  "base_keymap": "VSCode",
+  "theme": "Kadalas Dark",
+  "ui_font_size": 14,
+  "buffer_font_size": 13,
+  "buffer_line_height": "comfortable",
+  "buffer_font_family": "Geist Mono",
+  "ui_font_family": "Geist Mono",
+  "show_edit_predictions": true,
+  "autosave": "on_focus_change",
+  "use_system_window_tabs": true,
+  "lsp": {
+    "vtsls": {
+      "settings": {
+        "typescript": {
+          "updateImportsOnFileMove": {
+            "enabled": "always"
+          }
+        },
+        "javascript": {
+          "updateImportsOnFileMove": {
+            "enabled": "always"
+          }
+        }
+      },
+      "enable_lsp_tasks": true
+    },
+    "rust-analyzer": {
+      "initialization_options": {
+        "inlayHints": {
+          "maxLength": null,
+          "lifetimeElisionHints": {
+            "enable": "skip_trivial",
+            "useParameterNames": true,
+          },
+          "closureReturnTypeHints": {
+            "enable": "always",
+          },
+        },
+      },
+    },
+  },
+  "languages": {
+    "Rust": {
+      "formatter": {
+        "external": {
+          "command": "rustfmt",
+          "arguments": ["--emit=stdout"],
+        },
+      },
+    },
+    "Slint": {
+      "language_servers": ["slint-lsp"],
+      "format_on_save": "on",
+    },
+    "Ruby": {
+      "formatter": {
+        "external": {
+          "command": "bundle",
+          "arguments": [
+            "exec",
+            "rubocop",
+            "-A",
+            "--format",
+            "quiet",
+            "--stderr",
+            "--stdin",
+            "{buffer_path}",
+          ],
+        },
+      },
+      "format_on_save": "on",
+    },
+  },
+}
