@@ -106,6 +106,12 @@ source $ZSH/oh-my-zsh.sh
 # opencode
 export PATH="$HOME/.opencode/bin:$PATH"
 
+# zig
+export PATH=$PATH:~/Users/arjun/.zig/
+
+# zine
+export PATH=/usr/local/bin:$PATH
+
 # mise (Ruby version manager)
 if [ -x "$HOME/.local/bin/mise" ]; then
   eval "$("$HOME/.local/bin/mise" activate zsh --shims)"
@@ -128,3 +134,4 @@ esac
 if [ -d "/Applications/Neovide.app" ]; then
   alias neovide='/Applications/Neovide.app/Contents/MacOS/neovide'
 fi
+
